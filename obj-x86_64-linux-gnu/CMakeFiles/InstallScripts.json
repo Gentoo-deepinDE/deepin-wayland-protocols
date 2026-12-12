@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/halcyon_rain/ppa-work/deepin-wayland-protocols-1.10.0.33/obj-x86_64-linux-gnu/cmake_install.cmake",
+		"/home/halcyon_rain/ppa-work/deepin-wayland-protocols-1.10.0.33/obj-x86_64-linux-gnu/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
